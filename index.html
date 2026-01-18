@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Julius+Sans+One&family=Lalezar&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <ul id="navHeader">
+            <li><a href="#contactText">Contact</a></li>
+            <li><a href="#projectsText">Projects</a></li>
+        </ul>
+    </nav>
+    <header>
+
+    
+
+        <img id="selfPortrait" src="images/SelfPicture.jpg">
+        <h1 id="name">Zykhe Hall</h1>
+        <h2 id="description">Web Design and Developer</h2>
+        <button id="projectBtn" onclick="window.location.href='#projectsText';">npm start projects</button>
+        <button id="contactBtn" onclick="window.location.href='#contactText';">run contactMe</button>
+    </header>
+    <div id="sectionBackground">
+        <section id="AboutMe">
+            <h1 id="aboutMeText">About Me</h1>
+            <p id="about">I’m Zykhe Hall, a web developer and designer. While i’m more focused on front end design and development. I also like to do back-end development.
+                I like learning new concepts to <span id="impAbout">create the vision you want for your website. If you need a custom website that still increases sales, a coded from scratch website from me is what you need.</span>
+            </p>
+        </section>
+    </div>
+    <h1 id="projectsText">projects.html</h1>
+    <div id="projects">
+        
+        <div class="project">
+            <img src="images/whatIfGamePic.png">
+            <a class="projectLink">Website/In Progress</a>
+        </div>
+
+        <div class="project"> 
+            <img src="images/hallsElectricPic.png">
+            <a class="projectLink">Design/In Progress</a>
+        </div>
+
+        <div class="project">
+            <img src="images/koffeeWebsitePic.png">
+            <a class="projectLink" href="https://www.figma.com/design/MjMsvisRxiULeInOyarcFn/Untitled?t=jgAC6tCr3rkmdHuk-1" target="_blank" rel="noopener noreferrer">Design/Done</a>
+        </div>
+
+    </div>
+</div>
+
+<h1 id="contactText">contact.html</h1>
+
+<div id="contactSection">
+    <div id="terminalWindow">
+        <div id="terminalBar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span id="terminalTitle">terminal — contact_me.sh</span>
+        </div>
+
+        <form id="contactForm">
+            <label class="terminalLabel">> name:</label>
+            <input type="text" id="contactName" required>
+
+            <label class="terminalLabel">> email:</label>
+            <input type="email" id="contactEmail" required>
+
+            <label class="terminalLabel">> message:</label>
+            <textarea id="contactMessage" required></textarea>
+
+            <button id="contactSubmit">> send</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

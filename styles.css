@@ -1,0 +1,353 @@
+
+html{
+    scroll-behavior: smooth;
+    scrollbar-width: 1000px;
+}
+
+#navbar{
+    position:absolute;
+    width: 95vw;
+    height: 10vw;
+    z-index: 1;
+
+}
+#navHeader{
+    width: 95vw;
+    height: 10vw;
+    list-style-type: none;
+    padding: 0 0 0 0;
+    margin: 0 0 0 0;
+
+    
+}
+
+#navHeader li a{
+    padding-top: 1vw;
+    display: inline;
+    float: right;
+    font-family: "Julius Sans One";
+    font-weight: 100;
+    font-size: 2vw;
+    margin-left: 5vw;
+    color: #FFEEF2;
+    text-decoration: underline;
+}
+
+#navHeader li a:hover{
+    color: #B5362A;
+}
+
+
+
+body {
+  margin: 0;
+  background-color: #0D1321;                 /* Remove default browser margin */
+}
+
+header {
+  position: relative;        /* Needed for layering */
+  overflow: hidden;          /* Prevent canvas overflow */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  width: 100%;
+  box-sizing: border-box;  
+  
+  background: linear-gradient(
+    180deg,
+    #0D1321,
+    #1A2338,
+    #0D1321
+  );
+  
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease-in-out infinite;
+  padding-bottom: 10vw;
+
+}
+
+header {
+
+
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 0% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+#selfPortrait{
+    margin-top: 10vw;
+    width: 20vw;
+    height: auto;
+    border-radius: 20vw;
+ 
+}
+
+#name{
+    margin: 0 0 0 0;
+    font-family: "Lalezar";
+    color: #FFEEF2;
+    font-weight: 85;
+    height: 4vw;
+    font-size: 5vw;
+}
+
+#description{
+        margin: 2.2vw 0 0 0;
+        font-size: 1.5vw;
+    font-family: "Julius Sans One";
+    font-weight: 50;
+    color: #FFEEF2;
+}
+
+#projectBtn{
+    margin-top: 2vw;
+    width: 20vw;
+    height: 3vw;
+    border-radius: 15vw;
+    font-family: "Lalezar";
+    font-size: 1.7vw;
+    background-color: #B5362A;
+    color:#FFEEF2;
+    outline: none;
+    border: none;
+    margin-bottom: 1vw;
+    transition: 100ms;
+}
+
+#projectBtn:hover{
+    width: 22vw;
+    height: 4vw;
+    font-size: 1.9vw;
+}
+
+#projectBtn:active{
+    width: 22vw;
+    height: 4vw;
+    font-size: 1.9vw;
+     background-color: #1D2D44;
+}
+
+
+#contactBtn{
+    width: 15vw;
+    height: 3vw;
+    border-radius: 15vw;
+    font-family: "Lalezar";
+    font-size: 1.7vw;
+    background-color: #FFEEF2;
+    color:#B5362A;
+    outline: none;
+    border: none;
+    transition: 100ms;
+}
+
+#contactBtn:hover{
+    width: 17vw;
+    height: 4vw;
+    font-size: 1.9vw;
+}
+
+#contactBtn:active{
+    width: 17vw;
+    height: 4vw;
+    font-size: 1.9vw;
+    background-color: #1D2D44;
+}
+
+#sectionBackground{
+    background-color: #1D2D44;
+    height: 50vw;
+}
+
+#AboutMe{
+    margin-top: 0px;
+    margin-left: 8vw;
+    font-size: 7vw;
+    font-family: "Lalezar";
+    color: #FFEEF2;
+    margin-bottom: 0;
+   
+}
+#aboutMeText{
+    margin: 0 0 0 0;
+}
+
+#about{
+    margin: 0 10vw 20vw 0;
+    font-family: "Cal Sans";
+    font-size: 2.5vw;
+
+}
+
+#impAbout{
+    text-decoration: underline;
+    font-weight: 200;
+    color: #B5362A;
+}
+
+#projects{
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 75vw;
+    height: auto;
+    gap: 10vw;
+}
+
+
+
+#projectsText{
+    text-align: center;
+    font-family: "Lalezar";
+    font-size: 5vw;
+    color: #FFEEF2;
+}
+
+
+
+.projectLink{
+    text-decoration: underline;
+    color: #FFEEF2;
+    font-family: "Cal Sans";
+}
+
+
+.project{
+        margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 50vw;
+    height: auto;
+    color: #FFEEF2;
+    text-align: center;
+    gap: 1vw;
+    font-size: 2vw;
+}
+
+a:hover{
+    color: #B5362A;
+}
+
+#project img:hover{
+    width: 100vw;
+    height: auto;    
+}
+
+/* Title */
+#contactText {
+    text-align: center;
+    font-family: "Lalezar";
+    font-size: 5vw;
+    color: #FFEEF2;
+    margin-top: 10vw;
+}
+
+/* Centering container */
+#contactSection {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10vw;
+}
+
+/* Terminal window */
+#terminalWindow {
+    width: 65vw;
+    background-color: #0D1321;
+    border-radius: 1.5vw;
+    box-shadow: 0 0 2vw rgba(0,0,0,0.4);
+    overflow: hidden;
+    border: 0.3vw solid #1D2D44;
+}
+
+/* Terminal top bar */
+#terminalBar {
+    background-color: #1D2D44;
+    padding: 1vw;
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    font-family: "Julius Sans One";
+    color: #FFEEF2;
+    font-size: 1.3vw;
+}
+
+.dot {
+    width: 1vw;
+    height: 1vw;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.red { background-color: #B5362A; }
+.yellow { background-color: #E0C14A; }
+.green { background-color: #4CAF50; }
+
+/* Form styling */
+#contactForm {
+    padding: 3vw;
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+}
+
+.terminalLabel {
+    font-family: "Lalezar";
+    color: #B5362A;
+    font-size: 1.5vw;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 95%;
+    padding: 1.5vw;
+    border-radius: 1vw;
+    border: none;
+    outline: none;
+    font-family: "Cal Sans";
+    font-size: 1.5vw;
+    background-color: #1D2D44;
+    color: #FFEEF2;
+}
+
+#contactForm textarea {
+    height: 15vw;
+    resize: none;
+}
+
+/* Submit button */
+#contactSubmit {
+    width: 20vw;
+    height: 3.5vw;
+    border-radius: 15vw;
+    font-family: "Lalezar";
+    font-size: 1.7vw;
+    background-color: #B5362A;
+    color:#FFEEF2;
+    outline: none;
+    border: none;
+    transition: 100ms;
+    margin: 0 auto;
+}
+
+#contactSubmit:hover {
+    width: 22vw;
+    height: 4vw;
+    font-size: 1.9vw;
+}
+
+#contactSubmit:active {
+    background-color: #1A2338;
+}
